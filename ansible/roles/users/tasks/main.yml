@@ -1,0 +1,7 @@
+---
+- name: Create deploy user
+  user:
+    name: deploy
+    shell: /bin/bash
+    state: present
+    groups: sudo
